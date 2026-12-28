@@ -1,3 +1,5 @@
+⚠️ Archived: This repository is archived. The main [armel/uv-k1-k5v3-firmware-custom](https://github.com/armel/uv-k1-k5v3-firmware-custom) repository now includes a built-in app that provides similar functionality.
+
 # Quansheng UV-K1/K5V3 Custom Firmware (Bad Apple!! Version)
 >Custom firmware for the Quansheng UV-K1 / UV-K5V3 radios, based on [armel/uv-k1-k5v3-firmware-custom](https://github.com/armel/uv-k1-k5v3-firmware-custom), featuring the iconic "Bad Apple!!" animation (3m 39s) with a chip-generated melody playback.
 
